@@ -5,6 +5,19 @@ architecture figures. Describe the design, fix its connections, and generate
 HTML with inline vector SVG, a PNG preview and a JSON drawing record. An
 optional Windows exporter recreates the drawing as editable Visio shapes.
 
+## Paper review and delivery
+
+Trace signals from the design to the caption, check printed proportions and
+verify which TIFFs appear in the Word manuscript. The audit runs locally.
+
+- [Signal tracing and worked examples - Chinese](reference/workflow.md)
+- [Print layout and review - Chinese](reference/review.md)
+- [Word image audit and limitations](reference/audit.md)
+
+```sh
+python lib/check_docx.py manuscript.docx figures/
+```
+
 ## Example gallery
 
 Start with the example that answers your reader's question. Each preview is

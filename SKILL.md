@@ -1,6 +1,6 @@
 ---
 name: circuit-figure
-description: Draw block, circuit, datapath or hardware/system architecture diagrams for a paper as code-generated vector figures (HTML/SVG + PNG) with an editable Visio (.vsdx) export. Use when asked to draw, redraw, revise or lay out a block diagram, circuit schematic, module/architecture figure, memory-and-datapath figure or control-logic figure for a manuscript, especially when wires must be orthogonal and crossing-free, when several figures must share one style, or when the author needs a Visio file.
+description: Draw block, circuit, datapath or hardware/system architecture diagrams for a paper as code-generated vector figures (HTML/SVG + PNG) with an editable Visio (.vsdx) export. Use when asked to draw, redraw, revise or lay out a block diagram, circuit schematic, module/architecture figure, memory-and-datapath figure or control-logic figure for a manuscript, especially when wires must be orthogonal and crossing-free, when several figures must share one style, or when the author needs a Visio file. Also use for circuit figure reviews and checking Word manuscript images against final TIFFs.
 ---
 
 # Circuit figure
@@ -8,6 +8,15 @@ description: Draw block, circuit, datapath or hardware/system architecture diagr
 Figures are drawn by code in millimetres with the bundled library (`lib/figlib.mjs`). Every mark is stored as data, so one source gives HTML/SVG, a PNG preview, a crossing count and a Visio file. Call list: `reference/api.md`. Worked example: `examples/example_pipeline.mjs`.
 
 Most errors in these figures are wrong connections, not ugly layout. So fix what is connected to what before deciding where anything goes, and never let a layout round change it.
+
+## Review and delivery
+
+For review-only requests preserve the source. Trace operands and enable signals
+against equations and RTL. Check one normal case and one boundary case.
+Use [worked examples in Chinese](reference/workflow.md) and the
+[print checklist in Chinese](reference/review.md) for detailed review.
+For Word version checks follow [the local audit](reference/audit.md).
+Inspect the rendered manuscript separately for placement and cropping.
 
 ## Workflow
 
